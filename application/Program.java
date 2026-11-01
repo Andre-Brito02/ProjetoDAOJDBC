@@ -34,10 +34,15 @@ public class Program {
         sellerDao.insert(newSeller);
         IO.println("Inserted! New id = " + newSeller.getId());
 
-        IO.println("\n=== Test 4: seller insert ===");
+        IO.println("\n=== Test 5: seller update ===");
         seller = sellerDao.findById(1);
         seller.setName("Martha Wayne");
         sellerDao.update(seller);
         IO.println("Update completed");
+
+        IO.println("\n=== Test 6: seller delete ===");
+        int id = Integer.parseInt(IO.readln("Enter id for delete test: "));
+        sellerDao.deleteById(id);
+        IO.println("Delete completed");
     }
 }
