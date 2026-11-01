@@ -9,6 +9,7 @@ public class Program {
 
         SellerDao sellerDao = DaoFactory.createSellerDao();
         Seller seller = sellerDao.findById(3);
+        IO.println("=== Test 1: seller findById ===");
         IO.println(seller);
     }
 }
