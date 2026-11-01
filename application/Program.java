@@ -33,5 +33,11 @@ public class Program {
         Seller newSeller = new Seller(null, "Greg", "greg@gmail.com", LocalDate.now(), 4000.0, department);
         sellerDao.insert(newSeller);
         IO.println("Inserted! New id = " + newSeller.getId());
+
+        IO.println("\n=== Test 4: seller insert ===");
+        seller = sellerDao.findById(1);
+        seller.setName("Martha Wayne");
+        sellerDao.update(seller);
+        IO.println("Update completed");
     }
 }
